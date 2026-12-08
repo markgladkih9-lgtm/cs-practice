@@ -20,10 +20,11 @@ print("Каждый второй элемент:", hours[::2])
 print("В обратном порядке:", hours[::-1])
 
 # Задание 3. Строки и столбцы таблицы
-temperatures = np.array([,
- ,
- ,
-])
+temperatures = np.array((
+    (12, 14, 13, 15),
+    (11, 13, 16, 17),
+    (10, 12, 15, 18),
+))
 
 print("\n--- Задание 3 ---")
 print("Форма:", temperatures.shape, "Измерений:", temperatures.ndim, "Элементов:", temperatures.size)
