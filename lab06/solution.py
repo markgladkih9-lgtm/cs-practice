@@ -2,7 +2,7 @@ def count_by_extension(paths: list[str]) -> dict[str, int]:
     counts: dict[str, int] = {}
     for path in paths:
         filename = path.rsplit("/", 1)[-1]
-        if "." in filename:
+        if "." in filename and not (filename.startswith(".") and filename.count(".") == 1):
             ext = filename.rsplit(".", 1)[-1].lower()
         else:
             ext = ""
